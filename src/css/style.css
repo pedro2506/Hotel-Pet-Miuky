@@ -1586,28 +1586,29 @@ h3 {
 }
 
 /* Celulares muito estreitos */
+/* Ajuste do nome e subtítulo no celular */
+@media (max-width: 640px) {
+
+    .site-header .brand-name {
+        font-size: 1.55rem !important;
+    }
+
+    .site-header .brand-sub {
+        font-size: 0.68rem !important;
+        letter-spacing: 0.08em;
+    }
+
+}
+
+/* Ajuste para celulares menores */
 @media (max-width: 360px) {
 
-    .brand>img {
-        width: 54px;
-        height: 54px;
+    .site-header .brand-name {
+        font-size: 1.35rem !important;
     }
 
-    .brand-name {
-        font-size: 1.25rem;
+    .site-header .brand-sub {
+        font-size: 0.58rem !important;
     }
 
-    .brand-sub {
-        font-size: 0.65rem;
-        letter-spacing: 0.06em;
-    }
-
-    .menu-toggle {
-        width: 40px;
-        height: 40px;
-    }
-
-    .hero {
-        padding-top: 7.5rem;
-    }
 }
