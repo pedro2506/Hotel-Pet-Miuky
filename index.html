@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Pet Miuky | Hospedagem e Cuidado com Carinho para Cães</title>
+    <meta name="description"
+        content="No Hotel Pet Miuky, seu melhor amigo recebe atenção individualizada, segurança, acolhimento e carinho sob o cuidado dedicado da Agda. Conheça nosso espaço em Aracruz - ES." />
+    <meta name="keywords"
+        content="hotel pet, hospedagem para cães, hotel para cachorros, Hotel Pet Miuky, Aracruz, cuidado pet" />
+    <meta name="author" content="Hotel Pet Miuky" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#F2B93B" />
+
+    <!-- Open Graph / Redes Sociais -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Hotel Pet Miuky | Seu pet merece uma hospedagem cheia de carinho!" />
+    <meta property="og:description"
+        content="Hospedagem e cuidado para cães com ambiente acolhedor, carinho e tranquilidade para os tutores." />
+    <meta property="og:locale" content="pt_BR" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="src/assets/favicon.svg" />
+
+    <!-- Tipografia Boutique -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS do Projeto -->
+    <link rel="stylesheet" href="src/css/style.css" />
+
+    <!-- Dados Estruturados para SEO (Google) -->
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Hotel Pet Miuky",
+    "description": "Hotel especializado em hospedagem e cuidado de cães, com atendimento atencioso e ambiente acolhedor.",
+    "telephone": "+55-27-98111-0156",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Aracruz",
+      "addressRegion": "ES",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://instagram.com/hotelpetmiuky"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+    <!-- =========================================
+       HEADER FIXO
+  ========================================= -->
+    <header class="site-header" id="siteHeader">
+        <div class="container header-inner">
+            <a href="#inicio" class="brand" aria-label="Hotel Pet Miuky - Página Inicial">
+                <img src="src/assets/Logo_HPM.jpg" alt="Hotel Pet Miuky" width="100" height="100" />
+                <span class="brand-emblem" aria-hidden="true">
+                    <svg width="35" height="50" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+                        stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="8" cy="7.5" r="1.6" />
+                        <circle cx="16" cy="7.5" r="1.6" />
+                        <circle cx="5.2" cy="11.5" r="1.4" />
+                        <circle cx="18.8" cy="11.5" r="1.4" />
+                        <path
+                            d="M12 11.2c-2.6 0-4.7 2-4.7 4.4 0 1.4 1.1 2.4 2.5 2.4 1 0 1.6-.4 2.2-.4s1.2.4 2.2.4c1.4 0 2.5-1 2.5-2.4 0-2.4-2.1-4.4-4.7-4.4z" />
+                    </svg>
+                </span>
+                <span class="brand-text">
+                    <span class="brand-name">Hotel Pet Miuky</span>
+                    <span class="brand-sub">Hospedagem &amp; Day Care</span>
+                </span>
+            </a>
+
+            <nav class="nav-desktop" aria-label="Navegação principal">
+                <ul class="nav-links">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#servicos">Serviços</a></li>
+                    <li><a href="#diferenciais">Diferenciais</a></li>
+                    <li><a href="#galeria">Galeria</a></li>
+                    <li><a href="#depoimentos">Depoimentos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+                <a class="btn btn--primary header-cta"
+                    href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20hospedagem%20no%20Hotel%20Pet%20Miuky."
+                    target="_blank" rel="noopener noreferrer">
+                    WhatsApp
+                </a>
+            </nav>
+
+            <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu" aria-expanded="false"
+                aria-controls="mobileDrawer">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round">
+                    <line x1="4" y1="7" x2="20" y2="7" />
+                    <line x1="4" y1="12" x2="20" y2="12" />
+                    <line x1="4" y1="17" x2="20" y2="17" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+        <div class="mobile-panel" role="dialog" aria-label="Menu de navegação">
+            <div>
+                <div class="mobile-top">
+                    <span class="brand-name">Hotel Pet Miuky</span>
+                    <button class="menu-toggle" id="menuClose" type="button" aria-label="Fechar menu">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round">
+                            <line x1="18" y1="6" x2="6" y2="18" />
+                            <line x1="6" y1="6" x2="18" y2="18" />
+                        </svg>
+                    </button>
+                </div>
+                <ul class="mobile-nav">
+                    <li><a href="#sobre" class="mobile-link">Sobre o Hotel</a></li>
+                    <li><a href="#servicos" class="mobile-link">Nossos Serviços</a></li>
+                    <li><a href="#diferenciais" class="mobile-link">Nosso Diferencial</a></li>
+                    <li><a href="#galeria" class="mobile-link">Galeria de Fotos</a></li>
+                    <li><a href="#depoimentos" class="mobile-link">Depoimentos</a></li>
+                    <li><a href="#contato" class="mobile-link">Contato e Reservas</a></li>
+                </ul>
+            </div>
+            <a class="btn btn--primary"
+                href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20hospedagem%20no%20Hotel%20Pet%20Miuky."
+                target="_blank" rel="noopener noreferrer">
+                Fale conosco pelo WhatsApp
+            </a>
+        </div>
+    </div>
+
+    <main id="conteudo-principal">
+        <!-- =========================================
+         1. PÁGINA INICIAL (HERO)
+    ========================================= -->
+        <section class="hero" id="inicio">
+            <div class="container hero-grid">
+                <div class="reveal">
+                    <span class="eyebrow">Hotel Especializado em Cães</span>
+                    <h1 class="hero-title">Seu pet merece uma hospedagem cheia de <em>carinho!</em></h1>
+                    <p class="hero-subtitle">
+                        No Hotel Pet Miuky, seu melhor amigo recebe atenção, cuidado e todo o carinho que merece, mesmo
+                        quando você precisa estar longe.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn btn--primary"
+                            href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20a%20hospedagem%20no%20Hotel%20Pet%20Miuky."
+                            target="_blank" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                            Fale conosco pelo WhatsApp
+                        </a>
+                        <a class="btn btn--outline" href="#galeria">Conheça nosso espaço</a>
+                    </div>
+
+                    <div class="hero-trust" aria-label="Pilares do Hotel Pet Miuky">
+                        <div class="trust-item"><span class="trust-dot"></span>Atenção individualizada</div>
+                        <div class="trust-item"><span class="trust-dot"></span>Ambiente acolhedor</div>
+                        <div class="trust-item"><span class="trust-dot"></span>Tranquilidade para tutores</div>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal">
+                    <div class="hero-frame">
+                        <!-- SUBSTITUIR PELA FOTO REAL DO ESPAÇO ACOLHEDOR DO HOTEL PET MIUKY -->
+                        <img src="src/assets/Isabela&Scott.png"
+                            alt="Cães felizes e relaxados em ambiente acolhedor de hospedagem" fetchpriority="high" />
+                    </div>
+                    <div class="hero-badge">
+                        <p class="hero-badge-title">Carinho em cada detalhe</p>
+                        <p class="hero-badge-text">Cuidado próximo e responsável para que seu cão se sinta seguro e
+                            amado.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         2. SOBRE O HOTEL — fundo esmeralda clara
+    ========================================= -->
+        <section class="section section--emerald-soft" id="sobre">
+            <div class="container about-grid">
+                <div class="about-media reveal">
+                    <div class="about-photo-wrap">
+                        <!-- Fotografia real de Agda e Miuky -->
+                        <img src="src/assets/Agda&Miuky4.jpeg"
+                            alt="Agda com sua Miuky, simbolizando o carinho e o acolhimento do Hotel Pet Miuky"
+                            loading="lazy" />
+                        <div class="about-accent-frame" aria-hidden="true"></div>
+                    </div>
+                    <div class="about-caption-card">
+                        <strong>Agda &amp; Miuky</strong>
+                        <span>Acolhimento e dedicação no dia a dia</span>
+                    </div>
+                </div>
+
+                <div class="about-copy reveal">
+                    <span class="eyebrow">Sobre o Hotel</span>
+                    <h2 class="section-title">Um lugar com amor verdadeiro para os pets</h2>
+                    <p>
+                        O <strong>Hotel Pet Miuky</strong> nasceu do desejo de oferecer aos cães muito mais do que um
+                        espaço de estadia: um local seguro, tranquilo e afetuoso, onde cada hóspede é tratado com
+                        respeito ao seu ritmo e à sua personalidade.
+                    </p>
+                    <p>
+                        À frente do acolhimento e do cuidado diário está <strong>Agda</strong> — inspiração viva do carinho, da sensibilidade e da responsabilidade
+                        que guiam cada momento dentro do hotel.
+                    </p>
+
+                    <blockquote class="about-quote">
+                        "Quando você confia seu melhor amigo aos nossos cuidados, nosso compromisso é retribuir com
+                        atenção genuína, segurança e acolhimento de verdade."
+                    </blockquote>
+
+                    <div class="about-highlights">
+                        <div class="about-pill">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" aria-hidden="true">
+                                <path
+                                    d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                            </svg>
+                            <span>Presença próxima e afetuosa da responsável</span>
+                        </div>
+                        <div class="about-pill">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.8" aria-hidden="true">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                            </svg>
+                            <span>Responsabilidade e foco no bem-estar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         3. NOSSOS SERVIÇOS — fundo areia (padrão do body)
+    ========================================= -->
+        <section class="section" id="servicos">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow">Nossos Serviços</span>
+                    <h2 class="section-title">Cada detalhe pensado para o bem-estar do seu pet!</h2>
+                    <p class="section-lead">
+                        No Hotel Pet Miuky, cada etapa da estadia une rotina tranquila, supervisão constante e momentos leves de alegria.
+                    </p>
+                </div>
+
+                <div class="services-grid">
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 10.5L12 3l9 7.5" />
+                                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                                <path d="M9.5 21v-6a2.5 2.5 0 0 1 5 0v6" />
+                            </svg>
+                        </div>
+                        <h3>Hospedagem para cães</h3>
+                        <p>
+                            Estadia pensada para proporcionar conforto e segurança enquanto você viaja ou cumpre seus
+                            compromissos, mantendo o acolhimento que seu pet precisa.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12 21s-7-4.5-9.5-9A5.6 5.6 0 0 1 12 5.4 5.6 5.6 0 0 1 21.5 12C19 16.5 12 21 12 21z" />
+                            </svg>
+                        </div>
+                        <h3>Cuidados e acompanhamento</h3>
+                        <p>
+                            Acompanhamento atento ao longo de toda a hospedagem, respeitando hábitos, necessidades e
+                            particularidades de cada hóspede com zelo constante.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="9" />
+                                <path d="M8.5 8.5c2 2 5 2 7 0" />
+                                <path d="M8.5 15.5c2-2 5-2 7 0" />
+                            </svg>
+                        </div>
+                        <h3>Momentos de brincadeiras e diversão</h3>
+                        <p>
+                            Tempo dedicado à recreação leve, interação positiva e estímulos saudáveis para que os dias
+                            no hotel sejam alegres e equilibrados.
+                        </p>
+                    </article>
+
+                    <article class="service-card reveal">
+                        <div class="service-icon" aria-hidden="true">
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                            </svg>
+                        </div>
+                        <h3>Ambiente de descanso e acolhimento</h3>
+                        <p>
+                            Espaço preparado para oferecer pausas tranquilas, conforto e serenidade para o descanso
+                            merecido após momentos de interação.
+                        </p>
+                    </article>
+                </div>
+
+                <!-- ESPAÇO RESERVADO PARA INFORMAÇÕES COMPLEMENTARES -->
+                <div class="services-note reveal">
+                    <div>
+                        <h3>Informações complementares da hospedagem</h3>
+                        <p>
+                            Espaço reservado para detalhar orientações de chegada, rotina de alimentação, requisitos de
+                            vacinação e demais combinações diretamente com os tutores.
+                        </p>
+                    </div>
+                    <a class="btn btn--outline"
+                        href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20receber%20as%20orienta%C3%A7%C3%B5es%20e%20informa%C3%A7%C3%B5es%20sobre%20a%20hospedagem%20no%20Hotel%20Pet%20Miuky."
+                        target="_blank" rel="noopener noreferrer">
+                        Consultar detalhes
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         4. NOSSO DIFERENCIAL — fundo esmeralda escura
+    ========================================= -->
+        <section class="section section--sage" id="diferenciais">
+            <div class="container diff-layout">
+                <div class="diff-sticky reveal">
+                    <span class="eyebrow">Nosso Diferencial</span>
+                    <h2 class="section-title">A tranquilidade de saber que seu pet está em ótimas mãos</h2>
+                    <p class="section-lead">
+                        Nosso padrão de cuidado prioriza proximidade, respeito e paz de espírito para toda a família.
+                    </p>
+                </div>
+
+                <div class="diff-list">
+                    <div class="diff-item reveal">
+                        <span class="diff-num">01</span>
+                        <div>
+                            <h3>Atendimento atencioso</h3>
+                            <p>Escuta cuidadosa desde o primeiro contato para compreender a rotina e as preferências do
+                                seu cão.</p>
+                        </div>
+                    </div>
+
+                    <div class="diff-item reveal">
+                        <span class="diff-num">02</span>
+                        <div>
+                            <h3>Ambiente acolhedor</h3>
+                            <p>Espaço harmonioso, limpo e organizado para transmitir calma e sensação de lar desde a
+                                chegada.</p>
+                        </div>
+                    </div>
+
+                    <div class="diff-item reveal">
+                        <span class="diff-num">03</span>
+                        <div>
+                            <h3>Carinho e dedicação aos hóspedes</h3>
+                            <p>Cada pet recebe afeto verdadeiro, paciência e respeito ao seu temperamento durante toda a
+                                estadia.</p>
+                        </div>
+                    </div>
+
+                    <div class="diff-item reveal">
+                        <span class="diff-num">04</span>
+                        <div>
+                            <h3>Atenção individualizada</h3>
+                            <p>Olhar próximo para as necessidades específicas de cada hóspede, sem tratamentos
+                                apressados ou impessoais.</p>
+                        </div>
+                    </div>
+
+                    <div class="diff-item reveal">
+                        <span class="diff-num">05</span>
+                        <div>
+                            <h3>Tranquilidade para os tutores</h3>
+                            <p>Confiança e serenidade para você cumprir seus compromissos sabendo que seu pet
+                                está bem cuidado.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         5. GALERIA DE FOTOS — fundo amarelo-sol claro
+    ========================================= -->
+        <section class="section section--sun-soft" id="galeria">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow">Galeria de Fotos</span>
+                    <h2 class="section-title">Momentos de descanso, carinho e diversão</h2>
+                    <p class="section-lead">
+                        Clique em qualquer fotografia para visualizar em tamanho ampliado e conhecer a atmosfera do
+                        nosso espaço.
+                    </p>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <!-- SUBSTITUIR PELAS FOTOS REAIS DOS HÓSPEDES E DO HOTEL PET MIUKY -->
+                    <button class="gallery-item reveal" type="button"
+                        data-src="src/assets/Scott_dormindo.jpeg"
+                        data-caption="Descanso tranquilo em um ambiente acolhedor e sereno"
+                        aria-label="Ampliar foto: Descanso tranquilo em ambiente acolhedor">
+                        <img src="src/assets/Scott_dormindo.jpeg"
+                            alt="Cão descansando confortavelmente em ambiente claro e aconchegante" loading="lazy" />
+                        <span class="gallery-overlay">
+                            <span class="gallery-caption">Descanso acolhedor</span>
+                            <span class="gallery-zoom" aria-hidden="true">+</span>
+                        </span>
+                    </button>
+
+                    <button class="gallery-item gallery-item--tall reveal" type="button"
+                        data-src="src/assets/Channel_brincando.jpg"
+                        data-caption="Momentos de brincadeira e energia positiva"
+                        aria-label="Ampliar foto: Momentos de brincadeira">
+                        <img src="src/assets/Channel_brincando.jpg"
+                            alt="Cão feliz em momento de interação e carinho" loading="lazy" />
+                        <span class="gallery-overlay">
+                            <span class="gallery-caption">Carinho e interação</span>
+                            <span class="gallery-zoom" aria-hidden="true">+</span>
+                        </span>
+                    </button>
+
+                    <button class="gallery-item reveal" type="button"
+                        data-src="src/assets/azeitona_no_sofa.jpg"
+                        data-caption="Atenção individualizada para cada hóspede"
+                        aria-label="Ampliar foto: Atenção individualizada">
+                        <img src="src/assets/azeitona_no_sofa.jpg"
+                            alt="Cão sereno observando o ambiente tranquilo" loading="lazy" />
+                        <span class="gallery-overlay">
+                            <span class="gallery-caption">Atenção próxima</span>
+                            <span class="gallery-zoom" aria-hidden="true">+</span>
+                        </span>
+                    </button>
+
+                    <button class="gallery-item reveal" type="button"
+                        data-src="src/assets/Amora_sorrindo.jpg"
+                        data-caption="Alegria e socialização leve durante a estadia"
+                        aria-label="Ampliar foto: Alegria e socialização">
+                        <img src="src/assets/Amora_sorrindo.jpg"
+                            alt="Cão sorridente aproveitando momento de diversão" loading="lazy" />
+                        <span class="gallery-overlay">
+                            <span class="gallery-caption">Diversão e bem-estar</span>
+                            <span class="gallery-zoom" aria-hidden="true">+</span>
+                        </span>
+                    </button>
+
+                    <button class="gallery-item reveal" type="button"
+                        data-src="src/assets/Ayra_no_sofa.jpg"
+                        data-caption="Cuidado delicado e seguro em cada momento"
+                        aria-label="Ampliar foto: Cuidado delicado e seguro">
+                        <img src="src/assets/Ayra_no_sofa.jpg"
+                            alt="Cão relaxado em ambiente confortável e seguro" loading="lazy" />
+                        <span class="gallery-overlay">
+                            <span class="gallery-caption">Conforto e paz</span>
+                            <span class="gallery-zoom" aria-hidden="true">+</span>
+                        </span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         6. DEPOIMENTOS — fundo esmeralda clara
+    ========================================= -->
+        <section class="section section--emerald-soft" id="depoimentos">
+            <div class="container">
+                <div class="section-header section-header--center reveal">
+                    <span class="eyebrow">Depoimentos</span>
+                    <h2 class="section-title">A confiança de quem ama seu pet</h2>
+                    <p class="section-lead">
+                        Valorizamos a transparência: este espaço é dedicado exclusivamente às avaliações reais enviadas
+                        pelos tutores que já hospedaram seus cães conosco.
+                    </p>
+                </div>
+
+                <div class="reviews-stage reveal">
+                    <div class="reviews-stars" aria-hidden="true">
+                        <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
+                    </div>
+                    <h3>Espaço reservado para depoimentos reais</h3>
+                    <p>
+                        Assim que os relatos dos nossos clientes forem autorizados para publicação, eles serão exibidos
+                        aqui com o nome do tutor e do seu pet.
+                    </p>
+
+                    <div class="reviews-slots" aria-label="Espaços reservados para futuras avaliações reais">
+                        <div class="review-slot">
+                            <span class="review-slot-label">Avaliação real 01</span>
+                            <p>Aguardando publicação de relato verificado de tutor(a).</p>
+                        </div>
+                        <div class="review-slot">
+                            <span class="review-slot-label">Avaliação real 02</span>
+                            <p>Aguardando publicação de relato verificado de tutor(a).</p>
+                        </div>
+                        <div class="review-slot">
+                            <span class="review-slot-label">Avaliação real 03</span>
+                            <p>Aguardando publicação de relato verificado de tutor(a).</p>
+                        </div>
+                    </div>
+
+                    <a class="btn btn--outline"
+                        href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20deixar%20meu%20depoimento%20sobre%20a%20experi%C3%AAncia%20no%20Hotel%20Pet%20Miuky."
+                        target="_blank" rel="noopener noreferrer">
+                        Enviar meu depoimento pelo WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- =========================================
+         7. CONTATO E RESERVAS — fundo areia (padrão do body)
+    ========================================= -->
+        <section class="section" id="contato">
+            <div class="container contact-grid">
+                <div class="reveal">
+                    <span class="eyebrow">Contato e Reservas</span>
+                    <h2 class="section-title">Seu melhor amigo merece essa experiência!</h2>
+                    <p class="section-lead">
+                        Fale diretamente conosco para consultar datas disponíveis, tirar dúvidas e combinar a melhor
+                        acolhida para o seu cão.
+                    </p>
+
+                    <div style="margin-top: 1.75rem;">
+                        <a class="btn btn--primary"
+                            href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Quero%20fazer%20uma%20reserva%20no%20Hotel%20Pet%20Miuky."
+                            target="_blank" rel="noopener noreferrer">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                            </svg>
+                            Reservar pelo WhatsApp (27) 98111-0156
+                        </a>
+                    </div>
+
+                    <div class="contact-info-list">
+                        <div class="contact-info-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </span>
+                            <div>
+                                <strong>Endereço e Localização</strong>
+                                <!-- INSERIR ENDEREÇO COMPLETO E LINK DO GOOGLE MAPS QUANDO DEFINIDO -->
+                                <span>Rua Flor de Lótus, 06 - Jardins - Aracruz/ES
+                                        <p></p>
+                                    Cep: 29190-371
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                                </svg>
+                            </span>
+                            <div>
+                                <strong>Instagram</strong>
+                                <a href="https://instagram.com/hotelpetmiuky" target="_blank"
+                                    rel="noopener noreferrer">@hotelpetmiuky</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-info-item">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </span>
+                            <div>
+                                <strong>WhatsApp</strong>
+                                <a href="https://wa.me/5527981110156" target="_blank" rel="noopener noreferrer">(27)
+                                    98111-0156</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card reveal">
+                    <h3 style="font-size: 1.9rem; margin-bottom: 0.45rem;">Solicite disponibilidade</h3>
+                    <p style="font-size: 0.94rem; margin-bottom: 1.6rem;">
+                        Preencha os dados abaixo para iniciar o atendimento já com as informações do seu pet no
+                        WhatsApp.
+                    </p>
+
+                    <form class="form-grid" id="bookingForm">
+                        <div class="field">
+                            <label for="tutorName">Seu nome</label>
+                            <input id="tutorName" name="tutorName" type="text" placeholder="Ex.: Ana Paula" required />
+                        </div>
+
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="tutorPhone">Telefone / WhatsApp</label>
+                                <input id="tutorPhone" name="tutorPhone" type="tel" placeholder="(27) 99999-9999"
+                                    required />
+                            </div>
+                            <div class="field">
+                                <label for="petName">Nome do pet</label>
+                                <input id="petName" name="petName" type="text" placeholder="Ex.: Miuky" required />
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <label for="stayPeriod">Período desejado</label>
+                            <input id="stayPeriod" name="stayPeriod" type="text" placeholder="Ex.: 20/12 a 26/12"
+                                required />
+                        </div>
+
+                        <button class="btn btn--gold" type="submit">
+                            Enviar solicitação pelo WhatsApp
+                        </button>
+
+                        <div class="form-feedback" id="formFeedback" role="status" aria-live="polite">
+                            Mensagem preparada! Estamos abrindo o WhatsApp para você concluir o atendimento com o Hotel
+                            Pet Miuky.
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- =========================================
+       8. RODAPÉ
+  ========================================= -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#inicio" class="brand" aria-label="Hotel Pet Miuky">
+                        <span class="brand-emblem" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="8" cy="7.5" r="1.6" />
+                                <circle cx="16" cy="7.5" r="1.6" />
+                                <circle cx="5.2" cy="11.5" r="1.4" />
+                                <circle cx="18.8" cy="11.5" r="1.4" />
+                                <path
+                                    d="M12 11.2c-2.6 0-4.7 2-4.7 4.4 0 1.4 1.1 2.4 2.5 2.4 1 0 1.6-.4 2.2-.4s1.2.4 2.2.4c1.4 0 2.5-1 2.5-2.4 0-2.4-2.1-4.4-4.7-4.4z" />
+                            </svg>
+                        </span>
+                        <span class="brand-text">
+                            <span class="brand-name">Hotel Pet Miuky</span>
+                            <span class="brand-sub">Hospedagem &amp; Cuidado</span>
+                        </span>
+                    </a>
+                    <p class="footer-desc">
+                        Hospedagem e cuidado de cães com carinho, atenção individualizada e ambiente acolhedor para a
+                        tranquilidade dos tutores.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Navegação</h3>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#sobre">Sobre o Hotel</a></li>
+                        <li><a href="#servicos">Nossos Serviços</a></li>
+                        <li><a href="#diferenciais">Nosso Diferencial</a></li>
+                        <li><a href="#galeria">Galeria de Fotos</a></li>
+                        <li><a href="#depoimentos">Depoimentos</a></li>
+                        <li><a href="#contato">Contato e Reservas</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="footer-heading">Canais Oficiais</h3>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="https://wa.me/5527981110156" target="_blank" rel="noopener noreferrer">
+                                WhatsApp: (27) 98111-0156
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://instagram.com/hotelpetmiuky" target="_blank" rel="noopener noreferrer">
+                                Instagram: @hotelpetmiuky
+                            </a>
+                        </li>
+                        <li>Aracruz, Espírito Santo</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear">2026</span> Hotel Pet Miuky. Todos os direitos reservados.</p>
+                <p>Carinho, segurança e acolhimento para o seu melhor amigo.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <a class="whatsapp-float"
+        href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20o%20Hotel%20Pet%20Miuky."
+        target="_blank" rel="noopener noreferrer" aria-label="Falar com o Hotel Pet Miuky pelo WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path
+                d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+        </svg>
+        <span>WhatsApp</span>
+    </a>
+
+    <!-- Lightbox da Galeria -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da foto"
+        aria-hidden="true">
+        <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button"
+            aria-label="Fechar foto ampliada">&times;</button>
+        <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button"
+            aria-label="Foto anterior">&#8249;</button>
+        <figure class="lightbox-figure">
+            <img id="lightboxImg" src="" alt="" />
+            <figcaption class="lightbox-caption" id="lightboxCaption"></figcaption>
+        </figure>
+        <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button"
+            aria-label="Próxima foto">&#8250;</button>
+    </div>
+
+    <!-- JavaScript do Projeto -->
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
