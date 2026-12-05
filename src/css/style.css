@@ -444,7 +444,7 @@ h3 {
 
 @media (max-width: 640px) {
     .hero {
-        padding-top: 7.5rem;
+        padding-top: 8.5rem;
         /* era calc(var(--header-h) + 1.25rem) */
     }
 }
