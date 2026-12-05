@@ -1458,6 +1458,9 @@ h3 {
             margin: 0;
             padding: 0.9;
         }
+                .site-header .brand-text {
+                    gap: 0.5rem;
+                }
 
     .brand-name {
         line-height: 0.85;
