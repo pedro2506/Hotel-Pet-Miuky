@@ -444,10 +444,12 @@ h3 {
 
 @media (max-width: 640px) {
     .hero {
-        padding-top: 8.5rem;
-        /* era calc(var(--header-h) + 1.25rem) */
+        padding-top: 10rem;
+            min-height: auto;
+            /* deixa a altura crescer com o conteúdo */
     }
 }
+
 .hero-grid {
     display: grid;
     grid-template-columns: 1.05fr 0.95fr;
