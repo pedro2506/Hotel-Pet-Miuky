@@ -1408,3 +1408,206 @@ h3 {
         right: 0.65rem;
     }
 }
+
+
+/* =========================================
+   CORREÇÃO RESPONSIVA - HOTEL PET MIUKY
+   Cabeçalho e espaçamento para celulares
+========================================= */
+
+@media (max-width: 640px) {
+
+    /* Cabeçalho */
+    .site-header {
+        padding: 0.55rem 0;
+    }
+
+    .site-header.is-scrolled {
+        padding: 0.45rem 0;
+    }
+
+    .header-inner {
+        gap: 0.5rem;
+        justify-content: space-between;
+    }
+
+    /* Logotipo */
+    .brand {
+        flex: 1;
+        min-width: 0;
+        gap: 0.55rem;
+    }
+
+    .brand > img {
+        width: 64px;
+        height: 64px;
+        max-width: 64px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    /* Nome e identificação */
+    .brand-text {
+        min-width: 0;
+        gap: 0.2rem;
+    }
+
+    .brand-name {
+        font-size: clamp(1.05rem, 4.5vw, 1.25rem);
+        line-height: 1.05;
+    }
+
+    .brand-sub {
+        font-size: 0.52rem;
+        letter-spacing: 0.08em;
+        line-height: 1.3;
+    }
+
+    /* Botão do menu */
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+    }
+
+    /* Espaçamento entre cabeçalho e conteúdo */
+    .hero {
+        padding-top: 8.5rem;
+        min-height: auto;
+    }
+
+    /* Identificação da página */
+    .hero .eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 0.10em;
+        margin-bottom: 0.85rem;
+    }
+}
+
+/* Celulares muito estreitos */
+@media (max-width: 360px) {
+
+    .brand > img {
+        width: 54px;
+        height: 54px;
+    }
+
+    .brand-name {
+        font-size: 1.05rem;
+    }
+
+    .brand-sub {
+        font-size: 0.46rem;
+        letter-spacing: 0.06em;
+    }
+
+    .menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        padding-top: 7.5rem;
+    }
+}
+
+/* =========================================
+   CORREÇÃO RESPONSIVA - HOTEL PET MIUKY
+   Cabeçalho e espaçamento para celulares
+========================================= */
+
+@media (max-width: 640px) {
+
+    /* Cabeçalho */
+    .site-header {
+        padding: 0.55rem 0;
+    }
+
+    .site-header.is-scrolled {
+        padding: 0.45rem 0;
+    }
+
+    .header-inner {
+        gap: 0.5rem;
+        justify-content: space-between;
+    }
+
+    /* Logotipo */
+    .brand {
+        flex: 1;
+        min-width: 0;
+        gap: 0.55rem;
+    }
+
+    .brand>img {
+        width: 64px;
+        height: 64px;
+        max-width: 64px;
+        object-fit: contain;
+        flex-shrink: 0;
+    }
+
+    /* Nome e identificação */
+    .brand-text {
+        min-width: 0;
+        gap: 0.2rem;
+    }
+
+    .brand-name {
+        font-size: clamp(1.05rem, 4.5vw, 1.25rem);
+        line-height: 1.05;
+    }
+
+    .brand-sub {
+        font-size: 0.52rem;
+        letter-spacing: 0.08em;
+        line-height: 1.3;
+    }
+
+    /* Botão do menu */
+    .menu-toggle {
+        width: 42px;
+        height: 42px;
+        flex-shrink: 0;
+    }
+
+    /* Espaçamento entre cabeçalho e conteúdo */
+    .hero {
+        padding-top: 8.5rem;
+        min-height: auto;
+    }
+
+    /* Identificação da página */
+    .hero .eyebrow {
+        font-size: 0.68rem;
+        letter-spacing: 0.10em;
+        margin-bottom: 0.85rem;
+    }
+}
+
+/* Celulares muito estreitos */
+@media (max-width: 360px) {
+
+    .brand>img {
+        width: 54px;
+        height: 54px;
+    }
+
+    .brand-name {
+        font-size: 1.05rem;
+    }
+
+    .brand-sub {
+        font-size: 0.46rem;
+        letter-spacing: 0.06em;
+    }
+
+    .menu-toggle {
+        width: 40px;
+        height: 40px;
+    }
+
+    .hero {
+        padding-top: 7.5rem;
+    }
+}
