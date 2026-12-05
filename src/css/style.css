@@ -430,7 +430,8 @@ h3 {
 .hero {
     position: relative;
     min-height: 100svh;
-    padding-top: calc(var(--header-h) + 2rem);
+    padding-top: 9rem;
+    /* era calc(var(--header-h) + 2rem) */
     padding-bottom: 4rem;
     display: flex;
     align-items: center;
@@ -441,6 +442,12 @@ h3 {
     overflow: hidden;
 }
 
+@media (max-width: 640px) {
+    .hero {
+        padding-top: 7.5rem;
+        /* era calc(var(--header-h) + 1.25rem) */
+    }
+}
 .hero-grid {
     display: grid;
     grid-template-columns: 1.05fr 0.95fr;
