@@ -1,12 +1,10 @@
 :root {
-    /* Paleta Hotel Pet Miuky */
     --white: #FFFFFF;
     --beige: #F7F1E5;
     --beige-deep: #E8DBC3;
     --emerald: #287348;
     --emerald-dark: #1E5A38;
     --emerald-soft: #E1F0E7;
-    /* faixa única de fundo em todas as seções */
     --coral: #F07858;
     --coral-dark: #D96245;
     --sun: #F2B93B;
@@ -14,24 +12,16 @@
     --gold: #F2B93B;
     --gold-soft: rgba(242, 185, 59, 0.24);
     --ink: #1F3527;
-    /* verde profundo para texto principal */
     --ink-muted: #3F5346;
-    /* verde médio para texto secundário */
-
-    /* Creme — texto sobre esmeralda, coral, rodapé */
     --cream: #FBF6EC;
     --lightpink: #db7093;
-
-    /* Aliases herdados */
     --sage: #287348;
     --sage-dark: #1E5A38;
     --sage-soft: #E1F0E7;
     --taupe: #287348;
     --taupe-dark: #1E5A38;
-
     --font-display: 'Cormorant Garamond', Georgia, serif;
     --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-
     --container: 1200px;
     --radius-sm: 12px;
     --radius-md: 20px;
@@ -39,6 +29,7 @@
     --shadow-soft: 0 18px 45px rgba(31, 53, 39, 0.10);
     --shadow-card: 0 10px 30px rgba(31, 53, 39, 0.08);
     --transition: 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    --header-h: 5.5rem;
 }
 
 *,
@@ -79,7 +70,6 @@ textarea {
     font-family: inherit;
 }
 
-/* Acessibilidade */
 .skip-link {
     position: absolute;
     left: -9999px;
@@ -110,7 +100,10 @@ textarea {
     background-color: var(--emerald-soft);
 }
 
-/* Todas as variantes caem no mesmo fundo — cor única por decisão de design */
+section[id] {
+    scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+
 .section--beige,
 .section--sage,
 .section--emerald-soft,
@@ -177,7 +170,6 @@ h3 {
     color: var(--ink-muted);
 }
 
-/* Botões */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -230,9 +222,6 @@ h3 {
     border-color: var(--coral-dark);
 }
 
-/* =========================================
-   HEADER
-========================================= */
 .site-header {
     position: fixed;
     top: 0;
@@ -363,7 +352,6 @@ h3 {
     background: var(--emerald-dark);
 }
 
-/* Menu Mobile */
 .mobile-drawer {
     position: fixed;
     inset: 0;
@@ -439,13 +427,10 @@ h3 {
     color: var(--cream);
 }
 
-/* =========================================
-   1. HERO
-========================================= */
 .hero {
     position: relative;
     min-height: 100svh;
-    padding-top: 6.5rem;
+    padding-top: calc(var(--header-h) + 2rem);
     padding-bottom: 4rem;
     display: flex;
     align-items: center;
@@ -524,6 +509,9 @@ h3 {
 
 .hero-visual {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
 }
 
 .hero-frame {
@@ -543,8 +531,6 @@ h3 {
 }
 
 .hero-badge {
-    position: absolute;
-    left: -1.5rem;
     background: var(--emerald-dark);
     border: 2px solid var(--cream);
     border-radius: var(--radius-md);
@@ -569,9 +555,6 @@ h3 {
     line-height: 1.45;
 }
 
-/* =========================================
-   2. SOBRE
-========================================= */
 .about-grid {
     display: grid;
     grid-template-columns: 0.95fr 1.05fr;
@@ -581,6 +564,9 @@ h3 {
 
 .about-media {
     position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
 }
 
 .about-photo-wrap {
@@ -608,8 +594,6 @@ h3 {
 }
 
 .about-caption-card {
-    position: absolute;
-    right: -1rem;
     background: var(--lightpink);
     border: 2px solid var(--cream);
     border-radius: var(--radius-sm);
@@ -684,9 +668,6 @@ h3 {
     color: var(--emerald-dark);
 }
 
-/* =========================================
-   3. SERVIÇOS
-========================================= */
 .services-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -778,9 +759,6 @@ h3 {
     border-color: var(--cream);
 }
 
-/* =========================================
-   4. DIFERENCIAIS
-========================================= */
 .diff-layout {
     display: grid;
     grid-template-columns: 0.9fr 1.1fr;
@@ -790,7 +768,7 @@ h3 {
 
 .diff-sticky {
     position: sticky;
-    top: 6.5rem;
+    top: calc(var(--header-h) + 1rem);
 }
 
 .diff-list {
@@ -822,7 +800,6 @@ h3 {
     font-size: 1.85rem;
     font-weight: 700;
     color: var(--sun);
-    /* amarelo-sol sobre esmeralda escuro = contraste máximo */
     line-height: 1;
     min-width: 36px;
 }
@@ -839,9 +816,6 @@ h3 {
     opacity: 0.9;
 }
 
-/* =========================================
-   5. GALERIA
-========================================= */
 .gallery-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -921,7 +895,6 @@ h3 {
     line-height: 1;
 }
 
-/* Lightbox */
 .lightbox {
     position: fixed;
     inset: 0;
@@ -1004,9 +977,6 @@ h3 {
     transform: translateY(-50%);
 }
 
-/* =========================================
-   6. DEPOIMENTOS
-========================================= */
 .reviews-stage {
     background: var(--white);
     border: 3px solid var(--emerald);
@@ -1081,9 +1051,6 @@ h3 {
     color: var(--cream);
 }
 
-/* =========================================
-   7. CONTATO
-========================================= */
 .contact-grid {
     display: grid;
     grid-template-columns: 0.95fr 1.05fr;
@@ -1226,9 +1193,6 @@ h3 {
     display: block;
 }
 
-/* =========================================
-   8. RODAPÉ
-========================================= */
 .site-footer {
     background: var(--emerald-dark);
     color: var(--cream);
@@ -1301,7 +1265,6 @@ h3 {
     opacity: 0.8;
 }
 
-/* Botão Flutuante WhatsApp */
 .whatsapp-float {
     position: fixed;
     right: 1.5rem;
@@ -1328,7 +1291,6 @@ h3 {
     box-shadow: 0 18px 38px rgba(240, 120, 88, 0.5);
 }
 
-/* Animações sutis de entrada */
 .reveal {
     opacity: 0;
     transform: translateY(22px);
@@ -1358,9 +1320,6 @@ h3 {
     }
 }
 
-/* =========================================
-   RESPONSIVIDADE
-========================================= */
 @media (max-width: 980px) {
     .nav-desktop {
         display: none;
@@ -1381,13 +1340,8 @@ h3 {
         position: static;
     }
 
-    .hero-badge {
-        left: 1rem;
-        bottom: 1rem;
-    }
-
-    .about-caption-card {
-        right: 1rem;
+    .hero-visual {
+        order: 2;
     }
 
     .gallery-grid {
@@ -1406,12 +1360,24 @@ h3 {
 }
 
 @media (max-width: 640px) {
+    :root {
+        --header-h: 4.5rem;
+    }
 
     .services-grid,
     .gallery-grid,
     .about-highlights,
     .form-row {
         grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding-top: calc(var(--header-h) + 1.25rem);
+    }
+
+    .hero-badge,
+    .about-caption-card {
+        max-width: 100%;
     }
 
     .whatsapp-float span {
