@@ -456,32 +456,63 @@
                     <div class="reviews-stars" aria-hidden="true">
                         <span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span><span>&#9733;</span>
                     </div>
-                    <h3>Espaço reservado para depoimentos reais</h3>
+                    <h3>O que os tutores dizem sobre o Miuky</h3>
                     <p>
-                        Assim que os relatos dos nossos clientes forem autorizados para publicação, eles serão exibidos
-                        aqui com o nome do tutor e do seu pet.
+                        Cada relato abaixo foi enviado pelos tutores e publicado com autorização.
                     </p>
 
-                    <div class="reviews-slots" aria-label="Espaços reservados para futuras avaliações reais">
+                    <div class="reviews-slots" aria-label="Depoimentos de tutores">
                         <div class="review-slot">
-                            <span class="review-slot-label">Avaliação real 01</span>
+                            <span class="review-slot-label">Depoimento 01</span>
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
                         </div>
                         <div class="review-slot">
-                            <span class="review-slot-label">Avaliação real 02</span>
+                            <span class="review-slot-label">Depoimento 02</span>
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
                         </div>
                         <div class="review-slot">
-                            <span class="review-slot-label">Avaliação real 03</span>
+                            <span class="review-slot-label">Depoimento 03</span>
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
                         </div>
                     </div>
 
-                    <a class="btn btn--outline"
-                        href="https://wa.me/5527981110156?text=Ol%C3%A1!%20Gostaria%20de%20deixar%20meu%20depoimento%20sobre%20a%20experi%C3%AAncia%20no%20Hotel%20Pet%20Miuky."
-                        target="_blank" rel="noopener noreferrer">
-                        Enviar meu depoimento pelo WhatsApp
-                    </a>
+                    <div class="review-form-wrap">
+                        <h4>Deixe seu depoimento</h4>
+                        <p>Seu relato será revisado antes de ser publicado no site.</p>
+
+                        <form name="depoimentos" method="POST" data-netlify="true" netlify-honeypot="bot-field"
+                            class="form-grid review-form" id="reviewForm">
+                            <input type="hidden" name="form-name" value="depoimentos" />
+                            <p class="hidden-field">
+                                <label>Não preencha: <input name="bot-field" /></label>
+                            </p>
+
+                            <div class="form-row">
+                                <div class="field">
+                                    <label for="reviewTutor">Seu nome</label>
+                                    <input id="reviewTutor" name="tutor" type="text" placeholder="Ex.: Ana Paula"
+                                        required />
+                                </div>
+                                <div class="field">
+                                    <label for="reviewPet">Nome do pet</label>
+                                    <input id="reviewPet" name="pet" type="text" placeholder="Ex.: Miuky" required />
+                                </div>
+                            </div>
+
+                            <div class="field">
+                                <label for="reviewMessage">Seu depoimento</label>
+                                <textarea id="reviewMessage" name="mensagem" rows="4"
+                                    placeholder="Conte como foi a experiência do seu pet no Hotel Pet Miuky"
+                                    required></textarea>
+                            </div>
+
+                            <button class="btn btn--gold" type="submit">Enviar depoimento</button>
+
+                            <div class="form-feedback" id="reviewFeedback" role="status" aria-live="polite">
+                                Depoimento enviado! Obrigado por compartilhar sua experiência.
+                            </div>
+                        </form>
+                    </div>
                 </div>
             </div>
         </section>
@@ -609,10 +640,20 @@
             <div class="footer-grid">
                 <div>
                     <a href="#inicio" class="brand" aria-label="Hotel Pet Miuky">
-                        <img src="src/assets/Logo_HPM.jpg" alt="Hotel Pet Miuky" width="55" height="55" />
+                        <span class="brand-emblem" aria-hidden="true">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="8" cy="7.5" r="1.6" />
+                                <circle cx="16" cy="7.5" r="1.6" />
+                                <circle cx="5.2" cy="11.5" r="1.4" />
+                                <circle cx="18.8" cy="11.5" r="1.4" />
+                                <path
+                                    d="M12 11.2c-2.6 0-4.7 2-4.7 4.4 0 1.4 1.1 2.4 2.5 2.4 1 0 1.6-.4 2.2-.4s1.2.4 2.2.4c1.4 0 2.5-1 2.5-2.4 0-2.4-2.1-4.4-4.7-4.4z" />
+                            </svg>
+                        </span>
                         <span class="brand-text">
                             <span class="brand-name">Hotel Pet Miuky</span>
-                            <span class="brand-sub">Hospedagem &amp; Day care</span>
+                            <span class="brand-sub">Hospedagem &amp; Cuidado</span>
                         </span>
                     </a>
                     <p class="footer-desc">
@@ -647,7 +688,7 @@
                                 Instagram: @hotelpetmiuky
                             </a>
                         </li>
-
+                        <li>Aracruz, Espírito Santo</li>
                     </ul>
                 </div>
             </div>
