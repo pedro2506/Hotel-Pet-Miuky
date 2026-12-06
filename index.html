@@ -461,7 +461,7 @@
                         Cada relato abaixo foi enviado pelos tutores e publicado com autorização.
                     </p>
 
-                    <div class="reviews-slots" aria-label="depoimentos de tutores">
+                    <div class="reviews-slots" aria-label="Depoimentos de tutores" id="reviewsSlots">
                         <div class="review-slot">
                             <span class="review-slot-label">Depoimento 01</span>
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
@@ -475,39 +475,37 @@
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
                         </div>
                     </div>
-
+                    
                     <div class="review-form-wrap">
                         <h4>Deixe seu depoimento</h4>
                         <p>Seu relato será revisado antes de ser publicado no site.</p>
-
+                    
                         <form name="depoimentos" method="POST" data-netlify="true" netlify-honeypot="bot-field"
                             class="form-grid review-form" id="reviewForm">
                             <input type="hidden" name="form-name" value="depoimentos" />
                             <p class="hidden-field">
                                 <label>Não preencha: <input name="bot-field" /></label>
                             </p>
-
+                    
                             <div class="form-row">
                                 <div class="field">
                                     <label for="reviewTutor">Seu nome</label>
-                                    <input id="reviewTutor" name="tutor" type="text" placeholder="Ex.: Ana Paula"
-                                        required />
+                                    <input id="reviewTutor" name="tutor" type="text" placeholder="Ex.: Ana Paula" required />
                                 </div>
                                 <div class="field">
                                     <label for="reviewPet">Nome do pet</label>
                                     <input id="reviewPet" name="pet" type="text" placeholder="Ex.: Miuky" required />
                                 </div>
                             </div>
-
+                    
                             <div class="field">
                                 <label for="reviewMessage">Seu depoimento</label>
                                 <textarea id="reviewMessage" name="mensagem" rows="4"
-                                    placeholder="Conte como foi a experiência do seu pet no Hotel Pet Miuky"
-                                    required></textarea>
+                                    placeholder="Conte como foi a experiência do seu pet no Hotel Pet Miuky" required></textarea>
                             </div>
-
-                            <button class="btn btn--gold" type="submit">Enviar depoimento</button>
-
+                    
+                            <button class="btn btn--gold" type="submit" id="reviewSubmitBtn">Enviar depoimento</button>
+                    
                             <div class="form-feedback" id="reviewFeedback" role="status" aria-live="polite">
                                 Depoimento enviado! Obrigado por compartilhar sua experiência.
                             </div>

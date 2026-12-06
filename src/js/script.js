@@ -126,3 +126,89 @@ bookingForm.addEventListener("submit", (e) => {
   formFeedback.classList.add("is-visible");
   window.open(url, "_blank", "noopener,noreferrer");
 });
+
+// Formulário de depoimentos — envia pro Netlify e adiciona o card na tela
+const reviewForm = document.getElementById("reviewForm");
+const reviewsSlots = document.getElementById("reviewsSlots");
+const reviewFeedback = document.getElementById("reviewFeedback");
+const reviewSubmitBtn = document.getElementById("reviewSubmitBtn");
+
+function escapeHtml(text) {
+    const div = document.createElement("div");
+    div.textContent = text;
+    return div.innerHTML;
+}
+
+if (reviewForm) {
+    reviewForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        const tutor = document.getElementById("reviewTutor").value.trim();
+        const pet = document.getElementById("reviewPet").value.trim();
+        const mensagem = document.getElementById("reviewMessage").value.trim();
+
+        if (!tutor || !pet || !mensagem) return;
+
+        const originalBtnText = reviewSubmitBtn.textContent;
+        reviewSubmitBtn.disabled = true;
+        reviewSubmitBtn.textContent = "Enviando...";
+
+        try {
+            const formData = new FormData(reviewForm);
+
+            const response = await fetch("/", {
+                method: "POST",
+                headers: { "Content-Type": "application/x-www-form-urlencoded" },
+                body: new URLSearchParams(formData).toString(),
+            });
+
+            if (!response.ok) throw new Error("Falha no envio");
+
+            // Remove o primeiro placeholder, se ainda existir
+            const placeholders = reviewsSlots.querySelectorAll(".review-slot");
+            const podeAdicionar = placeholders.length < 3;
+            if (podeAdicionar) {
+                const firstPlaceholder = reviewsSlots.querySelector(".review-slot p");
+                if (firstPlaceholder && firstPlaceholder.textContent.includes("Aguardando publicação")) {
+                    firstPlaceholder.closest(".review-slot").remove();
+                }
+            }
+
+            // Cria o card com o depoimento enviado
+            const card = document.createElement("div");
+            card.className = "review-slot";
+            card.innerHTML = `
+                <span class="review-slot-label">${escapeHtml(tutor)} &amp; ${escapeHtml(pet)}</span>
+                <p>${escapeHtml(mensagem)}</p>
+            `;
+
+            // Insere no topo (ou no fim, se os três já estiverem preenchidos)
+            if (reviewsSlots.firstElementChild) {
+                reviewsSlots.insertBefore(card, reviewsSlots.firstElementChild);
+            } else {
+                reviewsSlots.appendChild(card);
+            }
+
+            // Mantém no máximo 3 cards visíveis
+            while (reviewsSlots.children.length > 3) {
+                reviewsSlots.removeChild(reviewsSlots.lastElementChild);
+            }
+
+            // Atualiza feedback
+            reviewFeedback.textContent = "Depoimento enviado! Obrigado por compartilhar sua experiência.";
+            reviewFeedback.classList.add("is-visible");
+
+            reviewForm.reset();
+
+            setTimeout(() => {
+                reviewFeedback.classList.remove("is-visible");
+            }, 6000);
+        } catch (err) {
+            reviewFeedback.textContent = "Não conseguimos enviar seu depoimento. Tente novamente em instantes.";
+            reviewFeedback.classList.add("is-visible");
+        } finally {
+            reviewSubmitBtn.disabled = false;
+            reviewSubmitBtn.textContent = originalBtnText;
+        }
+    });
+}
