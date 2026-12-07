@@ -104,11 +104,78 @@ section[id] {
     scroll-margin-top: calc(var(--header-h) + 1rem);
 }
 
-.section--beige,
-.section--sage,
-.section--emerald-soft,
-.section--sun-soft {
+/* =========================================
+   FUNDOS POR SEÇÃO
+========================================= */
+.section--sobre {
+    background-color: var(--cream);
+}
+
+.section--servicos {
+    background-color: var(--sun-soft);
+}
+
+.section--diferenciais {
+    background-color: var(--emerald);
+}
+
+.section--galeria {
+    background-color: var(--beige);
+}
+
+.section--depoimentos {
     background-color: var(--emerald-soft);
+}
+
+.section--contato {
+    background-color: var(--emerald-dark);
+}
+
+/* Ajustes de texto nas seções de fundo escuro */
+.section--diferenciais .section-title,
+.section--contato .section-title {
+    color: var(--cream);
+}
+
+.section--diferenciais .section-lead,
+.section--contato .section-lead {
+    color: var(--cream);
+    opacity: 0.9;
+}
+
+.section--diferenciais .eyebrow,
+.section--contato .eyebrow {
+    color: var(--sun);
+}
+
+.section--diferenciais .eyebrow::before,
+.section--contato .eyebrow::before {
+    background-color: var(--coral);
+}
+
+.section--diferenciais .eyebrow::after,
+.section--contato .eyebrow::after {
+    background-color: var(--coral);
+}
+
+/* Card de contato sobre fundo escuro continua branco e legível */
+.section--contato .contact-card {
+    background: var(--white);
+    border-color: var(--cream);
+}
+
+.section--contato .contact-info-item {
+    background: var(--white);
+}
+
+.section--diferenciais .diff-item {
+    background: var(--emerald-dark);
+    border-color: rgba(251, 246, 236, 0.25);
+}
+
+.section--diferenciais .diff-item:hover {
+    background: var(--emerald-dark);
+    border-color: var(--sun);
 }
 
 .eyebrow {
@@ -431,7 +498,6 @@ h3 {
     position: relative;
     min-height: 100svh;
     padding-top: 9rem;
-    /* era calc(var(--header-h) + 2rem) */
     padding-bottom: 4rem;
     display: flex;
     align-items: center;
@@ -445,8 +511,7 @@ h3 {
 @media (max-width: 640px) {
     .hero {
         padding-top: 10rem;
-            min-height: auto;
-            /* deixa a altura crescer com o conteúdo */
+        min-height: auto;
     }
 }
 
@@ -1224,6 +1289,7 @@ h3 {
 .site-footer .brand-sub {
     color: var(--sun);
 }
+
 .site-footer .brand-text {
     gap: 0.3rem;
 }
@@ -1412,15 +1478,7 @@ h3 {
     }
 }
 
-
-/* =========================================
-   CORREÇÃO RESPONSIVA - HOTEL PET MIUKY
-   Cabeçalho e espaçamento para celulares
-========================================= */
-
 @media (max-width: 640px) {
-
-    /* Cabeçalho */
     .site-header {
         padding: 0.55rem 0;
     }
@@ -1434,116 +1492,6 @@ h3 {
         justify-content: space-between;
     }
 
-    /* Logotipo */
-    .brand {
-        flex: 1;
-        min-width: 0;
-        gap: 0rem;
-    }
-
-    .brand > img {
-        width: 64px;
-        height: 64px;
-        max-width: 64px;
-        object-fit: contain;
-        flex-shrink: 0;
-    }
-
-    /* Nome e identificação */
-        .brand-text {
-            min-width: 0;
-            display: flex;
-            flex-direction: column;
-            gap: 0;
-            margin: 0;
-            padding: 0.9;
-        }
-                .site-header .brand-text {
-                    gap: 0.5rem;
-                }
-
-    .brand-name {
-        line-height: 0.85;
-            margin: 0;
-            padding: 0;
-    }
-
-    .brand-sub {
-        line-height: 1;
-            margin: 0;
-            padding: 0;
-    }
-
-    /* Botão do menu */
-    .menu-toggle {
-        width: 42px;
-        height: 42px;
-        flex-shrink: 0;
-    }
-
-    /* Espaçamento entre cabeçalho e conteúdo */
-    .hero {
-        padding-top: 8.5rem;
-        min-height: auto;
-    }
-
-    /* Identificação da página */
-    .hero .eyebrow {
-        font-size: 0.68rem;
-        letter-spacing: 0.10em;
-        margin-bottom: 0.85rem;
-    }
-}
-
-/* Celulares muito estreitos */
-@media (max-width: 360px) {
-
-    .brand > img {
-        width: 54px;
-        height: 54px;
-    }
-
-    .brand-name {
-        font-size: 1.05rem;
-    }
-
-    .brand-sub {
-        font-size: 0.46rem;
-        letter-spacing: 0.06em;
-    }
-
-    .menu-toggle {
-        width: 40px;
-        height: 40px;
-    }
-
-    .hero {
-        padding-top: 7.5rem;
-    }
-}
-
-/* =========================================
-   CORREÇÃO RESPONSIVA - HOTEL PET MIUKY
-   Cabeçalho e espaçamento para celulares
-========================================= */
-
-@media (max-width: 640px) {
-
-    /* Cabeçalho */
-    .site-header {
-        padding: 0.55rem 0;
-    }
-
-    .site-header.is-scrolled {
-        padding: 0.45rem 0;
-    }
-
-    .header-inner {
-        gap: 0.5rem;
-        justify-content: space-between;
-    }
-
-    /* Logotipo */
     .brand {
         flex: 1;
         min-width: 0;
@@ -1558,45 +1506,41 @@ h3 {
         flex-shrink: 0;
     }
 
-    /* Nome e identificação */
-                .brand-text {
-                    display: grid;
-                    grid-template-rows: auto auto;
-                    align-content: start;
-                    gap: 0;
-                    min-width: 0;
-                    margin: 0;
-                    padding: 0;
-                }
-        
-                .brand-name {
-                    display: block;
-                    line-height: 0.8;
-                    margin: 0;
-                    padding: 0;
-                }
-        
-                .brand-sub {
-                    display: block;
-                    line-height: 0.8;
-                    margin: 0;
-                    padding: 0;
-                }
+    .brand-text {
+        display: grid;
+        grid-template-rows: auto auto;
+        align-content: start;
+        gap: 0;
+        min-width: 0;
+        margin: 0;
+        padding: 0;
+    }
 
-    /* Botão do menu */
+    .brand-name {
+        display: block;
+        line-height: 0.8;
+        margin: 0;
+        padding: 0;
+    }
+
+    .brand-sub {
+        display: block;
+        line-height: 0.8;
+        margin: 0;
+        padding: 0;
+    }
+
     .menu-toggle {
         width: 42px;
         height: 42px;
         flex-shrink: 0;
     }
 
-    /* Espaçamento entre cabeçalho e conteúdo */
     .hero {
         padding-top: 8.5rem;
         min-height: auto;
     }
 
-    /* Identificação da página */
     .hero .eyebrow {
         font-size: 0.68rem;
         letter-spacing: 0.10em;
@@ -1604,10 +1548,7 @@ h3 {
     }
 }
 
-/* Celulares muito estreitos */
-/* Ajuste do nome e subtítulo no celular */
 @media (max-width: 640px) {
-
     .site-header .brand-name {
         font-size: 1.55rem !important;
     }
@@ -1616,12 +1557,9 @@ h3 {
         font-size: 0.68rem !important;
         letter-spacing: 0.08em;
     }
-
 }
 
-/* Ajuste para celulares menores */
 @media (max-width: 360px) {
-
     .site-header .brand-name {
         font-size: 1.35rem !important;
     }
@@ -1629,12 +1567,9 @@ h3 {
     .site-header .brand-sub {
         font-size: 0.58rem !important;
     }
-
 }
 
-/* Ajuste de tipografia - versão desktop */
 @media (min-width: 641px) {
-
     .site-header .brand-name {
         font-size: 2.5rem;
     }
@@ -1643,7 +1578,6 @@ h3 {
         font-size: 0.90rem;
         letter-spacing: 0.18em;
     }
-
 }
 
 .review-form-wrap {
