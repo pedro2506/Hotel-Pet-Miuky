@@ -27,23 +27,36 @@
         href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
         rel="stylesheet" />
 
-    <link rel="stylesheet" href="src/css/style.css" />
+    <link rel="stylesheet" href="src/css/style.css?v=2" />
 
     <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Hotel Pet Miuky",
-    "description": "Hotel especializado em hospedagem e cuidado de cães, com atendimento atencioso e ambiente acolhedor.",
+    "description": "Hotel especializado em hospedagem e day care de cães, com atenção individualizada e ambiente acolhedor.",
     "telephone": "+55-27-98111-0156",
+    "url": "https://hotel-pet-miuky.netlify.app/",
+    "image": "https://hotel-pet-miuky.netlify.app/src/assets/Logo_HPM.jpg",
     "address": {
       "@type": "PostalAddress",
+      "streetAddress": "Rua Flor de Lótus, 06 - Jardins",
       "addressLocality": "Aracruz",
       "addressRegion": "ES",
+      "postalCode": "29190-371",
       "addressCountry": "BR"
     },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        "opens": "08:00",
+        "closes": "18:00"
+      }
+    ],
     "sameAs": [
-      "https://instagram.com/hotelpetmiuky"
+      "https://instagram.com/hotelpetmiuky",
+      "https://www.google.com/maps/place//@-19.8234362,-40.2660563,17z"
     ]
   }
   </script>
@@ -165,7 +178,7 @@
             </div>
         </section>
 
-        <section class="section section--emerald-soft" id="sobre">
+        <section class="section section--sobre" id="sobre">
             <div class="container about-grid">
                 <div class="about-media reveal">
                     <div class="about-photo-wrap">
@@ -220,7 +233,7 @@
             </div>
         </section>
 
-        <section class="section" id="servicos">
+        <section class="section section--servicos" id="servicos">
             <div class="container">
                 <div class="section-header section-header--center reveal">
                     <span class="eyebrow">Nossos Serviços</span>
@@ -311,7 +324,7 @@
             </div>
         </section>
 
-        <section class="section section--sage" id="diferenciais">
+        <section class="section section--diferenciais" id="diferenciais">
             <div class="container diff-layout">
                 <div class="diff-sticky reveal">
                     <span class="eyebrow">Nosso Diferencial</span>
@@ -370,7 +383,7 @@
             </div>
         </section>
 
-        <section class="section section--sun-soft" id="galeria">
+        <section class="section section--galeria" id="galeria">
             <div class="container">
                 <div class="section-header section-header--center reveal">
                     <span class="eyebrow">Galeria de Fotos</span>
@@ -441,7 +454,7 @@
             </div>
         </section>
 
-        <section class="section section--emerald-soft" id="depoimentos">
+        <section class="section section--depoimentos" id="depoimentos">
             <div class="container">
                 <div class="section-header section-header--center reveal">
                     <span class="eyebrow">Depoimentos</span>
@@ -475,31 +488,33 @@
                             <p>Aguardando publicação de relato verificado de tutor(a).</p>
                         </div>
                     </div>
-                    
+
                     <div class="review-form-wrap">
                         <h4>Deixe seu depoimento</h4>
                         <p>Seu relato será revisado antes de ser publicado no site.</p>
-                    
+
                         <form class="form-grid review-form" id="reviewForm">
                             <div class="form-row">
                                 <div class="field">
                                     <label for="reviewTutor">Seu nome</label>
-                                    <input id="reviewTutor" name="tutor" type="text" placeholder="Ex.: Ana Paula" required />
+                                    <input id="reviewTutor" name="tutor" type="text" placeholder="Ex.: Ana Paula"
+                                        required />
                                 </div>
                                 <div class="field">
                                     <label for="reviewPet">Nome do pet</label>
                                     <input id="reviewPet" name="pet" type="text" placeholder="Ex.: Miuky" required />
                                 </div>
                             </div>
-                        
+
                             <div class="field">
                                 <label for="reviewMessage">Seu depoimento</label>
                                 <textarea id="reviewMessage" name="mensagem" rows="4"
-                                    placeholder="Conte como foi a experiência do seu pet no Hotel Pet Miuky" required></textarea>
+                                    placeholder="Conte como foi a experiência do seu pet no Hotel Pet Miuky"
+                                    required></textarea>
                             </div>
-                        
+
                             <button class="btn btn--gold" type="submit" id="reviewSubmitBtn">Enviar depoimento</button>
-                        
+
                             <div class="form-feedback" id="reviewFeedback" role="status" aria-live="polite">
                                 Depoimento enviado! Obrigado por compartilhar sua experiência.
                             </div>
@@ -509,7 +524,7 @@
             </div>
         </section>
 
-        <section class="section" id="contato">
+        <section class="section section--contato" id="contato">
             <div class="container contact-grid">
                 <div class="reveal">
                     <span class="eyebrow">Contato e Reservas</span>
@@ -567,7 +582,8 @@
 
                         <div class="contact-info-item">
                             <span class="contact-icon" aria-hidden="true">
-                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="1.8">
                                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
                                     <circle cx="12" cy="10" r="3" />
                                 </svg>
@@ -732,7 +748,7 @@
             aria-label="Próxima foto">&#8250;</button>
     </div>
 
-    <script src="src/js/script.js"></script>
+    <script src="src/js/script.js?v=2"></script>
 </body>
 
 </html>
