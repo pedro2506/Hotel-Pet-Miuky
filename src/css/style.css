@@ -131,6 +131,36 @@ section[id] {
     background-color: var(--emerald-dark);
 }
 
+/* =========================================
+   GRADIENTE COM MOVIMENTO ESPELHADO
+   Hero e Depoimentos
+========================================= */
+.hero--gradient-animated,
+.section--gradient-animated {
+    background: linear-gradient(135deg,
+            #e1f0e7 0%,
+            #fcebc5 28%,
+            #fbe6e0 50%,
+            #fcebc5 72%,
+            #e1f0e7 100%);
+    background-size: 300% 300%;
+    animation: gradientShimmer 16s ease-in-out infinite alternate;
+}
+
+@keyframes gradientShimmer {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
 /* Ajustes de texto nas seções de fundo escuro */
 .section--diferenciais .section-title,
 .section--contato .section-title {
@@ -158,7 +188,6 @@ section[id] {
     background-color: var(--coral);
 }
 
-/* Card de contato sobre fundo escuro continua branco e legível */
 .section--contato .contact-card {
     background: var(--white);
     border-color: var(--cream);
@@ -322,18 +351,6 @@ h3 {
     gap: 0.75rem;
 }
 
-.brand-emblem {
-    width: 42px;
-    height: 42px;
-    border-radius: 50%;
-    background: var(--emerald);
-    border: 2px solid var(--emerald-dark);
-    display: grid;
-    place-items: center;
-    color: var(--cream);
-    flex-shrink: 0;
-}
-
 .brand-text {
     display: flex;
     flex-direction: column;
@@ -430,9 +447,8 @@ h3 {
     transition: opacity var(--transition), visibility var(--transition);
 }
 
-.mobile-drawer.is-open {
-    opacity: 1;
-    visibility: visible;
+.mobile-drawer.is-open .mobile-panel {
+    transform: translateX(0);
 }
 
 .mobile-panel {
@@ -450,10 +466,6 @@ h3 {
     transition: transform var(--transition);
     border-left: 3px solid var(--emerald);
     color: var(--ink);
-}
-
-.mobile-drawer.is-open .mobile-panel {
-    transform: translateX(0);
 }
 
 .mobile-top {
@@ -501,10 +513,6 @@ h3 {
     padding-bottom: 4rem;
     display: flex;
     align-items: center;
-    background:
-        radial-gradient(circle at 12% 20%, rgba(240, 120, 88, 0.12), transparent 46%),
-        radial-gradient(circle at 88% 82%, rgba(242, 185, 59, 0.14), transparent 48%),
-        var(--emerald-soft);
     overflow: hidden;
 }
 
@@ -1093,7 +1101,7 @@ h3 {
 .review-slot {
     padding: 1.4rem;
     border-radius: var(--radius-sm);
-    background: var(--emerald-soft);
+    background: var(--white);
     border: 2px dashed var(--emerald);
 }
 
@@ -1282,6 +1290,18 @@ h3 {
     border-bottom: 1px solid rgba(242, 185, 59, 0.35);
 }
 
+.site-footer .brand {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.site-footer .brand>img {
+    border-radius: var(--radius-sm);
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
 .site-footer .brand-name {
     color: var(--cream);
 }
@@ -1292,12 +1312,6 @@ h3 {
 
 .site-footer .brand-text {
     gap: 0.3rem;
-}
-
-.site-footer .brand-emblem {
-    background: var(--sun);
-    border-color: var(--cream);
-    color: var(--emerald-dark);
 }
 
 .footer-desc {
@@ -1389,6 +1403,11 @@ h3 {
         opacity: 1;
         transform: none;
         transition: none;
+    }
+
+    .hero--gradient-animated,
+    .section--gradient-animated {
+        animation: none;
     }
 
     *,
@@ -1546,9 +1565,7 @@ h3 {
         letter-spacing: 0.10em;
         margin-bottom: 0.85rem;
     }
-}
 
-@media (max-width: 640px) {
     .site-header .brand-name {
         font-size: 1.55rem !important;
     }
