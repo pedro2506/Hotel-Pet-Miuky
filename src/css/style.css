@@ -1396,7 +1396,7 @@ h3 {
 .whatsapp-float {
     position: fixed;
     right: 1.5rem;
-    bottom: 1.5rem;
+    bottom: 6.5rem;
     z-index: 950;
     display: inline-flex;
     align-items: center;
@@ -1404,12 +1404,17 @@ h3 {
     background: var(--emerald);
     color: var(--cream);
     border: 2px solid var(--cream);
-    padding: 0.85rem 1.2rem;
+    padding: 1rem 1.35rem;
     border-radius: 999px;
     font-weight: 700;
     font-size: 0.9rem;
     box-shadow: 0 14px 32px rgba(30, 90, 56, 0.42);
     transition: transform var(--transition), box-shadow var(--transition), background-color var(--transition), border-color var(--transition);
+}
+
+.whatsapp-float svg {
+    width: 26px;
+    height: 26px;
 }
 
 .whatsapp-float:hover {
@@ -1529,12 +1534,18 @@ h3 {
         display: none;
     }
 
-    .whatsapp-float {
-        width: 58px;
-        height: 58px;
-        padding: 0;
-        justify-content: center;
-    }
+        .whatsapp-float {
+            width: 64px;
+            height: 64px;
+            padding: 0;
+            justify-content: center;
+            bottom: 5.5rem;
+        }
+    
+        .whatsapp-float svg {
+            width: 28px;
+            height: 28px;
+        }
 
     .lightbox-prev {
         left: 0.65rem;
