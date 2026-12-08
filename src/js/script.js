@@ -125,6 +125,7 @@ bookingForm.addEventListener("submit", (e) => {
   const url = `https://wa.me/5527981110156?text=${encodeURIComponent(mensagem)}`;
   formFeedback.classList.add("is-visible");
   window.open(url, "_blank", "noopener,noreferrer");
+  bookingForm.reset();
 });
 
 // ===== Depoimentos com Supabase =====
